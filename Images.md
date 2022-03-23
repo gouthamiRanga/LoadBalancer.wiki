@@ -1,0 +1,1 @@
+gcloud compute images create version1 --project=winter-anchor-341007 --family=web-server --source-disk=version1 --source-disk-zone=us-central1-c --storage-location=asia-south1
